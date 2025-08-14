@@ -13,7 +13,7 @@ const tasks = [
   "Post an art with Sprite",
   "Engage with 10 Irys community post",
   "Create a short video about IRYS.",
-  "Read a docs about Irys",
+  "Read two docs about Irys",
   "Tag Josh and ask him Wen TGE",
   "Make Xaitoshi smile at any cost."
 ];
